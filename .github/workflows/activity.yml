@@ -1,0 +1,27 @@
+name: Refresh profile
+
+on:
+  schedule:
+    # 00:05, 05:05, 12:05 dan 18:05 WIB: ganti hari, pagi, siang, malam
+    - cron: "5 5,11,17,22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/activity.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git add assets/activity-*.svg assets/hero-*.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh greeting and activity"
+          git push
