@@ -1,27 +1,59 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img src="assets/terminal-light.svg" width="100%" alt="A Konsole window running fastfetch: Fedora Linux on a ThinkPad with KDE Plasma and Niri, from Pati, Central Java.">
+</picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=2"><img src="assets/hero-light.svg?v=2" width="100%" alt="Hi, I&#x27;m Moh. Anif Yuliansyah"></picture>
+# Hi, I'm Anif 👋
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg?v=2"><img src="assets/social-l-light.svg?v=2" width="30.952%" alt=""></picture><a href="https://github.com/anifyuli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg?v=2"><img src="assets/social-1-light.svg?v=2" width="7.619%" alt="github"></picture></a><a href="https://t.me/anifyuli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg?v=2"><img src="assets/social-2-light.svg?v=2" width="7.619%" alt="telegram"></picture></a><a href="https://instagram.com/anifyuli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg?v=2"><img src="assets/social-3-light.svg?v=2" width="7.619%" alt="instagram"></picture></a><a href="https://anifyuli.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg?v=2"><img src="assets/social-4-light.svg?v=2" width="7.619%" alt="language"></picture></a><a href="mailto:anifyuli007@outlook.co.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-5-dark.svg?v=2"><img src="assets/social-5-light.svg?v=2" width="7.619%" alt="mail"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg?v=2"><img src="assets/social-r-light.svg?v=2" width="30.952%" alt=""></picture>
+I'm a self-taught full-stack developer and Linux sysadmin from Pati, Indonesia. I build web apps with React and NestJS, and Linux desktop apps with C++ and Qt. I'm available for hire.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=2"><img src="assets/about-light.svg?v=2" width="100%" alt="About me"></picture>
+**[Portfolio](https://anifyuli.github.io)** · **[Jots, my blog](https://anifyuli.github.io/jots/)** · **[CV](https://anifyuli.github.io/docs/my-cv.pdf)** · [Email](mailto:anifyuli007@outlook.co.id) · [Telegram](https://t.me/anifyuli) · [Instagram](https://instagram.com/anifyuli)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=2"><img src="assets/stack-light.svg?v=2" width="100%" alt="Tech stack"></picture>
+## Apps I made for the Linux desktop
 
-<a href="https://github.com/Anifyuli/kryu-android-sdk-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-kryu-android-sdk-manager-dark.svg?v=2"><img src="assets/project-kryu-android-sdk-manager-light.svg?v=2" width="49%" alt="kryu-android-sdk-manager"></picture></a>&nbsp;<a href="https://github.com/Anifyuli/suzune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-suzune-dark.svg?v=2"><img src="assets/project-suzune-light.svg?v=2" width="49%" alt="suzune"></picture></a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anifyuli/kryu-android-sdk-manager"><img src="https://anifyuli.github.io/projects/kryu.webp" alt="Screenshot of Kryu"></a>
+      <h3><a href="https://github.com/Anifyuli/kryu-android-sdk-manager">Kryu</a></h3>
+      Manage the Android SDK, emulators and devices without Android Studio.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anifyuli/suzune"><img src="https://anifyuli.github.io/projects/suzune.webp" alt="Screenshot of Suzune Simpletune"></a>
+      <h3><a href="https://github.com/Anifyuli/suzune">Suzune Simpletune</a></h3>
+      A simple equalizer for your audio output, with AutoEQ presets for headphones.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anifyuli/koemori"><img src="https://anifyuli.github.io/projects/koemori.webp" alt="Screenshot of Koemori Purevoice"></a>
+      <h3><a href="https://github.com/Anifyuli/koemori">Koemori Purevoice</a></h3>
+      Cleans up your microphone for calls, streams and recordings.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Anifyuli/dms-companion"><img src="https://anifyuli.github.io/projects/dms.webp" alt="Screenshot of DMS Companion"></a>
+      <h3><a href="https://github.com/Anifyuli/dms-companion">DMS Companion</a></h3>
+      Fills the gaps around a Niri and DMS desktop.
+    </td>
+  </tr>
+</table>
 
-<a href="https://github.com/Anifyuli/koemori"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-koemori-dark.svg?v=2"><img src="assets/project-koemori-light.svg?v=2" width="49%" alt="koemori"></picture></a>&nbsp;<a href="https://github.com/Anifyuli/dms-companion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dms-companion-dark.svg?v=2"><img src="assets/project-dms-companion-light.svg?v=2" width="49%" alt="dms-companion"></picture></a>
+## My thesis
 
-<a href="https://github.com/Anifyuli/plasma-groovbx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-plasma-groovbx-dark.svg?v=2"><img src="assets/project-plasma-groovbx-light.svg?v=2" width="49%" alt="plasma-groovbx"></picture></a>&nbsp;<a href="https://github.com/Anifyuli/rempah_rasa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rempah-rasa-dark.svg?v=2"><img src="assets/project-rempah-rasa-light.svg?v=2" width="49%" alt="rempah_rasa"></picture></a>
+<a href="https://anifyuli.github.io/#mobile"><img src="https://anifyuli.github.io/projects/dakhilgate.webp" width="55%" align="right" alt="The DakhilGate admin dashboard and parents app, showing sample data"></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=2"><img src="assets/stats-light.svg?v=2" width="100%" alt="GitHub activity"></picture>
+**DakhilGate** is a school attendance system with RFID cards. Students tap a card on an ESP32 reader, the school follows along in an admin dashboard, and parents check attendance in their own app.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=2"><img src="assets/streak-light.svg?v=2" width="100%" alt="Streak"></picture>
+I first built the backend as NestJS microservices on K3s, then rewrote it as a lighter Go monolith.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg?v=2"><img src="assets/wave-light.svg?v=2" width="100%" alt=""></picture>
+React Native, Expo, Go, PostgreSQL, MQTT
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-l-dark.svg?v=2"><img src="assets/button-l-light.svg?v=2" width="25.821%" alt=""></picture><a href="https://anifyuli.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg?v=2"><img src="assets/button-1-light.svg?v=2" width="22.417%" alt="My website"></picture></a><a href="https://github.com/anifyuli?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg?v=2"><img src="assets/button-2-light.svg?v=2" width="25.939%" alt="All repositories"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-r-dark.svg?v=2"><img src="assets/button-r-light.svg?v=2" width="25.821%" alt=""></picture>
+<br clear="both">
 
-<a href="https://am-abdulmueed.me/m3readme?from=anifyuli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg?v=2"><img src="assets/credit-light.svg?v=2" width="auto" alt="Designed by M3Readme"></picture></a>
+## Small things for Fedora and friends
 
-</div>
+- [plasma-groovbx](https://github.com/Anifyuli/plasma-groovbx): a Gruvbox global theme for KDE Plasma 6
+- [scratch3-rpm](https://github.com/Anifyuli/scratch3-rpm): Scratch 3 Desktop packaged for Fedora and RHEL
+- [hoppscotch-rpm](https://github.com/Anifyuli/hoppscotch-rpm): Hoppscotch Desktop and CLI packaged for Fedora
+- [my-tweaks](https://github.com/Anifyuli/my-tweaks): small Fedora desktop fixes, packaged for Copr
+- [my-nixos](https://github.com/Anifyuli/my-nixos): the NixOS setup from my ThinkPad X280, archived but reusable
