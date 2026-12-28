@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <img src="assets/terminal-light.svg" width="100%" alt="A Konsole window running fastfetch: Fedora Linux on a ThinkPad with KDE Plasma and Niri, from Pati, Central Java.">
+  <img src="assets/terminal-light.svg" width="100%" alt="A Konsole window running fastfetch: Fedora Linux on a ThinkPad with KDE Plasma and Niri.">
 </picture>
 
 # Hi, I'm Anif 👋
 
-I'm a self-taught full-stack developer and Linux sysadmin from Pati, Indonesia. I build web apps with React and NestJS, and Linux desktop apps with C++ and Qt. I'm available for hire.
+I'm still learning to be a programmer. Along the way I've made some web apps with React and NestJS, and a few Linux desktop apps with C++ and Qt. If you'd like to work on something together, feel free to email me.
 
 **[Portfolio](https://anifyuli.github.io)** · **[Jots, my blog](https://anifyuli.github.io/jots/)** · **[CV](https://anifyuli.github.io/docs/my-cv.pdf)** · [Email](mailto:anifyuli007@outlook.co.id) · [Telegram](https://t.me/anifyuli) · [Instagram](https://instagram.com/anifyuli)
 
