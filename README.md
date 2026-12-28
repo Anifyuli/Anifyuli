@@ -1,12 +1,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="A Konsole window running fastfetch: Fedora Linux on a ThinkPad with KDE Plasma and Niri. Next to it, an anime-style portrait of Anif."></picture>
 
-# Hi, I'm Anif 👋
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/intro-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/intro-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg"><img src="assets/intro-light.svg" width="100%" alt="Hi, I'm Anif. I'm still learning to be a programmer. Along the way I've made some web apps with React and NestJS, and a few Linux desktop apps with C++ and Qt. If you'd like to work on something together, feel free to email me."></picture>
 
-I'm still learning to be a programmer. Along the way I've made some web apps with React and NestJS, and a few Linux desktop apps with C++ and Qt. If you'd like to work on something together, feel free to email me.
+<p align="center"><a href="https://anifyuli.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" width="131" alt="Portfolio"></picture></a> <a href="https://anifyuli.github.io/jots/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-jots-dark.svg"><img src="assets/button-jots-light.svg" width="165" alt="Jots, my blog"></picture></a> <a href="https://anifyuli.github.io/docs/my-cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cv-dark.svg"><img src="assets/button-cv-light.svg" width="86" alt="CV"></picture></a> <a href="mailto:anifyuli007@outlook.co.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" width="107" alt="Email"></picture></a> <a href="https://t.me/anifyuli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-telegram-dark.svg"><img src="assets/button-telegram-light.svg" width="133" alt="Telegram"></picture></a> <a href="https://instagram.com/anifyuli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-instagram-dark.svg"><img src="assets/button-instagram-light.svg" width="142" alt="Instagram"></picture></a></p>
 
-<a href="https://anifyuli.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" width="131" alt="Portfolio"></picture></a> <a href="https://anifyuli.github.io/jots/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-jots-dark.svg"><img src="assets/button-jots-light.svg" width="165" alt="Jots, my blog"></picture></a> <a href="https://anifyuli.github.io/docs/my-cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cv-dark.svg"><img src="assets/button-cv-light.svg" width="86" alt="CV"></picture></a> <a href="mailto:anifyuli007@outlook.co.id"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" width="107" alt="Email"></picture></a> <a href="https://t.me/anifyuli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-telegram-dark.svg"><img src="assets/button-telegram-light.svg" width="133" alt="Telegram"></picture></a> <a href="https://instagram.com/anifyuli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-instagram-dark.svg"><img src="assets/button-instagram-light.svg" width="142" alt="Instagram"></picture></a>
-
-## Apps I made for the Linux desktop
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/head-apps-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/head-apps-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/head-apps-dark.svg"><img src="assets/head-apps-light.svg" width="100%" alt="Apps I made for the Linux desktop"></picture></h3>
 
 <p align="center">
 <a href="https://github.com/Anifyuli/kryu-android-sdk-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kryu-dark.svg"><img src="assets/card-kryu-light.svg" width="412" alt="Kryu: manage the Android SDK, emulators and devices without Android Studio"></picture></a>
@@ -15,22 +13,17 @@ I'm still learning to be a programmer. Along the way I've made some web apps wit
 <a href="https://github.com/Anifyuli/dms-companion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dms-dark.svg"><img src="assets/card-dms-light.svg" width="412" alt="DMS Companion: fills the gaps around a Niri and DMS desktop"></picture></a>
 </p>
 
-## My thesis
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/head-thesis-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/head-thesis-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/head-thesis-dark.svg"><img src="assets/head-thesis-light.svg" width="100%" alt="My thesis"></picture></h3>
 
-<a href="https://anifyuli.github.io/#mobile"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dakhilgate-dark.svg"><img src="assets/card-dakhilgate-light.svg" width="412" align="right" alt="DakhilGate: the admin dashboard and parents app, showing sample data"></picture></a>
+<a href="https://anifyuli.github.io/#mobile"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/thesis-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/thesis-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/thesis-dark.svg"><img src="assets/thesis-light.svg" width="100%" alt="DakhilGate. A school attendance system with RFID cards. Students tap a card on an ESP32 reader, the school follows along in an admin dashboard, and parents check attendance in their own app. I first built the backend as NestJS microservices on K3s, then rewrote it as a lighter Go monolith. It uses React Native, Expo, Go, PostgreSQL and MQTT."></picture></a>
 
-**DakhilGate** is a school attendance system with RFID cards. Students tap a card on an ESP32 reader, the school follows along in an admin dashboard, and parents check attendance in their own app.
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/head-small-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/head-small-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/head-small-dark.svg"><img src="assets/head-small-light.svg" width="100%" alt="Small things for Fedora and friends"></picture></h3>
 
-I first built the backend as NestJS microservices on K3s, then rewrote it as a lighter Go monolith.
-
-It uses React Native, Expo, Go, PostgreSQL and MQTT.
-
-<br clear="both">
-
-## Small things for Fedora and friends
-
-- [plasma-groovbx](https://github.com/Anifyuli/plasma-groovbx): a Gruvbox global theme for KDE Plasma 6
-- [scratch3-rpm](https://github.com/Anifyuli/scratch3-rpm): Scratch 3 Desktop packaged for Fedora and RHEL
-- [hoppscotch-rpm](https://github.com/Anifyuli/hoppscotch-rpm): Hoppscotch Desktop and CLI packaged for Fedora
-- [my-tweaks](https://github.com/Anifyuli/my-tweaks): small Fedora desktop fixes, packaged for Copr
-- [my-nixos](https://github.com/Anifyuli/my-nixos): the NixOS setup from my ThinkPad X280, archived but reusable
+<p align="center">
+<a href="https://github.com/Anifyuli/plasma-groovbx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/small-plasma-groovbx-dark.svg"><img src="assets/small-plasma-groovbx-light.svg" width="412" alt="plasma-groovbx: Gruvbox global theme for KDE Plasma 6"></picture></a>
+<a href="https://github.com/Anifyuli/scratch3-rpm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/small-scratch3-rpm-dark.svg"><img src="assets/small-scratch3-rpm-light.svg" width="412" alt="scratch3-rpm: Scratch 3 Desktop for Fedora and RHEL"></picture></a>
+<a href="https://github.com/Anifyuli/hoppscotch-rpm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/small-hoppscotch-rpm-dark.svg"><img src="assets/small-hoppscotch-rpm-light.svg" width="412" alt="hoppscotch-rpm: Hoppscotch Desktop and CLI for Fedora"></picture></a>
+<a href="https://github.com/Anifyuli/my-tweaks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/small-my-tweaks-dark.svg"><img src="assets/small-my-tweaks-light.svg" width="412" alt="my-tweaks: Small Fedora desktop fixes, on Copr"></picture></a>
+<a href="https://github.com/Anifyuli/my-nixos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/small-my-nixos-dark.svg"><img src="assets/small-my-nixos-light.svg" width="412" alt="my-nixos: NixOS setup, archived but reusable"></picture></a>
+<a href="https://github.com/Anifyuli/dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/small-dotfiles-dark.svg"><img src="assets/small-dotfiles-light.svg" width="412" alt="dotfiles: My dotfiles, managed by Chezmoi"></picture></a>
+</p>
