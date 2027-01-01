@@ -10,6 +10,7 @@
 
 <p align="center">
 <a href="https://github.com/Anifyuli/kryu-android-sdk-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kryu-dark.svg"><img src="assets/card-kryu-light.svg" width="412" alt="Kryu: manage the Android SDK, emulators and devices without Android Studio"></picture></a>
+<a href="https://github.com/Anifyuli/qroku"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-qroku-dark.svg"><img src="assets/card-qroku-light.svg" width="412" alt="Qroku Calmnote: Markdown notes, to-dos and whiteboards that sync with Joplin"></picture></a>
 <a href="https://github.com/Anifyuli/suzune"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-suzune-dark.svg"><img src="assets/card-suzune-light.svg" width="412" alt="Suzune Simpletune: a simple equalizer for your audio output, with AutoEQ presets for headphones"></picture></a>
 <a href="https://github.com/Anifyuli/koemori"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-koemori-dark.svg"><img src="assets/card-koemori-light.svg" width="412" alt="Koemori Purevoice: cleans up your microphone for calls, streams and recordings"></picture></a>
 <a href="https://github.com/Anifyuli/dms-companion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dms-dark.svg"><img src="assets/card-dms-light.svg" width="412" alt="DMS Companion: fills the gaps around a Niri and DMS desktop"></picture></a>
@@ -20,6 +21,7 @@
 <h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/head-small-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/head-small-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/head-small-dark.svg"><img src="assets/head-small-light.svg" width="100%" alt="Small things for Fedora and friends"></picture></h3>
 
 <p align="center">
+<a href="https://github.com/Anifyuli/plasma-material3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/small-plasma-material3-dark.svg"><img src="assets/small-plasma-material3-light.svg" width="412" alt="plasma-material3: Material 3 theme for KDE Plasma 6"></picture></a>
 <a href="https://github.com/Anifyuli/plasma-groovbx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/small-plasma-groovbx-dark.svg"><img src="assets/small-plasma-groovbx-light.svg" width="412" alt="plasma-groovbx: Gruvbox global theme for KDE Plasma 6"></picture></a>
 <a href="https://github.com/Anifyuli/scratch3-rpm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/small-scratch3-rpm-dark.svg"><img src="assets/small-scratch3-rpm-light.svg" width="412" alt="scratch3-rpm: Scratch 3 Desktop for Fedora and RHEL"></picture></a>
 <a href="https://github.com/Anifyuli/my-tweaks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/small-my-tweaks-dark.svg"><img src="assets/small-my-tweaks-light.svg" width="412" alt="my-tweaks: Small Fedora desktop fixes, on Copr"></picture></a>
